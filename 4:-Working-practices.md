@@ -1,4 +1,4 @@
-# Developing a feature
+## Developing a feature
 * Checkout and switch to a branch using format `feature/{name-of-the-feature}`
 * Make changes
 * Publish the branch
