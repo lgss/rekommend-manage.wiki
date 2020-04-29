@@ -1,9 +1,9 @@
-# General
+## General
 
-## Home
+### Home
 Home configuration is imported by making a GET request to the rekommend-api endpoint.
 
-## Positive outcome
+### Positive outcome
 Positive outcome is imported by making a GET request to the rekommend-api endpoint.
 
 # Journeys
