@@ -6,11 +6,19 @@ Home configuration is imported by making a GET request to the rekommend-api endp
 {endpoint}/config/general
 ```
 
+#### Features
+* Configure primary colour of theme
+* Configure title of the application
+* Configure homepage content
+
 ### Positive outcome
 Positive outcome is imported by making a GET request to the rekommend-api endpoint.
 ```
 {endpoint}/config/positive-outcome
 ```
+
+#### Features
+* Create positive outcome content
 
 ## Journeys
 
