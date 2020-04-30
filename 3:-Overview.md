@@ -18,7 +18,7 @@ Positive outcome is imported by making a GET request to the rekommend-api endpoi
 ```
 
 #### Features
-* Create positive outcome content
+* Configure positive outcome content
 
 ## Journeys
 
