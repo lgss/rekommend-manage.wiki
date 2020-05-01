@@ -1,6 +1,6 @@
 ## Command line deployment
 
-* Add the name of the destination s3 bucket to an `.env` file or by specifying it as part your release pipeline.
+* Add the destination s3 bucket name to an `.env` file or by specifying it as part your release pipeline.
 ```
 VUE_APP_S3D_BUCKET = your_bucket_name
 ```
