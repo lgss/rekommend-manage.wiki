@@ -3,7 +3,7 @@
 ### Home
 Home configuration is imported by making a GET request to the rekommend-api endpoint.
 ```
-{endpoint}/config/general
+curl {endpoint}/config/general
 ```
 
 #### Features
@@ -14,7 +14,7 @@ Home configuration is imported by making a GET request to the rekommend-api endp
 ### Positive outcome
 Positive outcome is imported by making a GET request to the rekommend-api endpoint.
 ```
-{endpoint}/config/positive-outcome
+curl {endpoint}/config/positive-outcome
 ```
 
 #### Features
@@ -24,12 +24,12 @@ Positive outcome is imported by making a GET request to the rekommend-api endpoi
 
 Journeys are imported for configuration by making a GET request to the rekommend-api endpoint.
 ```
-{endpoint}/journeys/
+curl {endpoint}/journeys/
 ```
 
 A journey is administrated by making a POST, PUT, DELETE requests to the rekommend-api endpoint.
 ```
-{endpoint}/journeys/{journey-id}
+curl {endpoint}/journeys/{journey-id}
 ```
 
 ### Features
@@ -43,12 +43,12 @@ A journey is administrated by making a POST, PUT, DELETE requests to the rekomme
 
 Resources are imported for configuration by making a GET request to the rekommend-api endpoint.
 ```
-{endpoint}/resources/
+curl {endpoint}/resources/
 ```
 
 A resource is administrated by making a POST, PUT, DELETE requests to the rekommend-api endpoint.
 ```
-{endpoint}/resources/{resource-id}
+curl {endpoint}/resources/{resource-id}
 ```
 
 ### Features
